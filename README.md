@@ -26,7 +26,7 @@ Total: **106,434** lines of code across **816** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.5 / 10**
+Overall score: **8.4 / 10**
 
 Lowest-scoring checks:
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.15.0` (2026-10-21)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 14,493 · **Forks**: 2,588 · **Open issues**: 2,575 · **Contributors**: 510
+- **Stars**: 14,500 · **Forks**: 2,589 · **Open issues**: 2,575 · **Contributors**: 512
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 4797 · **Open PRs**: 120 · **Closed issues**: 2403 · **Open issues**: 172 · **Commits**: 5301
+- **Releases**: 86 · **Merged PRs**: 4799 · **Open PRs**: 127 · **Closed issues**: 2403 · **Open issues**: 172 · **Commits**: 5303
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 54 | 39 | 6 | 16 | 57 |
-| last60d | 2026-10-10 | 1 | 136 | 68 | 15 | 18 | 142 |
-| 90d | 2026-09-10 | 1 | 193 | 75 | 23 | 19 | 201 |
-| last180d | 2026-06-12 | 4 | 474 | 93 | 44 | 24 | 476 |
-| 360d | 2025-12-14 | 9 | 784 | 101 | 84 | 32 | 773 |
-| last720d | 2024-12-19 | 16 | 1241 | 108 | 144 | 82 | 1257 |
+| 30d | 2026-11-10 | 0 | 55 | 46 | 5 | 16 | 59 |
+| last60d | 2026-10-11 | 1 | 135 | 73 | 15 | 18 | 144 |
+| 90d | 2026-09-11 | 1 | 190 | 82 | 23 | 19 | 203 |
+| last180d | 2026-06-13 | 4 | 476 | 100 | 44 | 24 | 478 |
+| 360d | 2025-12-15 | 9 | 772 | 108 | 84 | 32 | 775 |
+| last720d | 2024-12-20 | 16 | 1243 | 115 | 144 | 81 | 1259 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:17:33Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:34:45Z._
