@@ -14,11 +14,11 @@ x install coredns
 
 ## Code insight
 
-Total: **106,875** lines of code across **817** files in the top 5 languages.
+Total: **107,621** lines of code across **822** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 106,708 | 7,707 | 13,986 | 805 |
+| Go | 107,454 | 7,793 | 14,036 | 810 |
 | ForgeConfig | 62 | 19 | 3 | 1 |
 | Makefile | 42 | 12 | 12 | 2 |
 | Yaml | 40 | 0 | 0 | 8 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.15.0` (2026-10-21)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 14,516 · **Forks**: 2,595 · **Open issues**: 2,575 · **Contributors**: 515
+- **Stars**: 14,519 · **Forks**: 2,598 · **Open issues**: 2,577 · **Contributors**: 515
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 4811 · **Open PRs**: 129 · **Closed issues**: 2404 · **Open issues**: 171 · **Commits**: 5315
+- **Releases**: 86 · **Merged PRs**: 4813 · **Open PRs**: 134 · **Closed issues**: 2404 · **Open issues**: 173 · **Commits**: 5317
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 57 | 51 | 6 | 15 | 56 |
-| last60d | 2026-10-15 | 1 | 138 | 79 | 14 | 17 | 137 |
-| 90d | 2026-09-15 | 1 | 198 | 87 | 22 | 18 | 199 |
-| last180d | 2026-06-17 | 4 | 478 | 105 | 45 | 23 | 483 |
-| 360d | 2025-12-19 | 9 | 782 | 113 | 84 | 31 | 776 |
-| last720d | 2024-12-24 | 16 | 1255 | 119 | 145 | 80 | 1270 |
+| 30d | 2026-11-15 | 0 | 56 | 54 | 3 | 16 | 58 |
+| last60d | 2026-10-16 | 1 | 136 | 81 | 14 | 19 | 139 |
+| 90d | 2026-09-16 | 1 | 193 | 92 | 22 | 20 | 201 |
+| last180d | 2026-06-18 | 4 | 478 | 110 | 45 | 24 | 485 |
+| 360d | 2025-12-20 | 9 | 782 | 118 | 84 | 33 | 778 |
+| last720d | 2024-12-25 | 16 | 1257 | 123 | 145 | 82 | 1272 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:38:06Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:36:31Z._
