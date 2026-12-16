@@ -14,11 +14,11 @@ x install coredns
 
 ## Code insight
 
-Total: **107,621** lines of code across **822** files in the top 5 languages.
+Total: **107,659** lines of code across **823** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 107,454 | 7,793 | 14,036 | 810 |
+| Go | 107,492 | 7,793 | 14,040 | 811 |
 | ForgeConfig | 62 | 19 | 3 | 1 |
 | Makefile | 42 | 12 | 12 | 2 |
 | Yaml | 40 | 0 | 0 | 8 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,519 · **Forks**: 2,598 · **Open issues**: 2,577 · **Contributors**: 515
+- **Stars**: 14,523 · **Forks**: 2,599 · **Open issues**: 2,578 · **Contributors**: 515
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 4813 · **Open PRs**: 134 · **Closed issues**: 2404 · **Open issues**: 173 · **Commits**: 5317
+- **Releases**: 86 · **Merged PRs**: 4815 · **Open PRs**: 144 · **Closed issues**: 2404 · **Open issues**: 174 · **Commits**: 5319
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 56 | 54 | 3 | 16 | 58 |
-| last60d | 2026-10-16 | 1 | 136 | 81 | 14 | 19 | 139 |
-| 90d | 2026-09-16 | 1 | 193 | 92 | 22 | 20 | 201 |
-| last180d | 2026-06-18 | 4 | 478 | 110 | 45 | 24 | 485 |
-| 360d | 2025-12-20 | 9 | 782 | 118 | 84 | 33 | 778 |
-| last720d | 2024-12-25 | 16 | 1257 | 123 | 145 | 82 | 1272 |
+| 30d | 2026-11-16 | 0 | 57 | 62 | 2 | 15 | 60 |
+| last60d | 2026-10-17 | 1 | 136 | 91 | 14 | 20 | 141 |
+| 90d | 2026-09-17 | 1 | 194 | 102 | 22 | 21 | 203 |
+| last180d | 2026-06-19 | 4 | 479 | 120 | 45 | 25 | 487 |
+| 360d | 2025-12-21 | 9 | 784 | 128 | 84 | 34 | 780 |
+| last720d | 2024-12-26 | 16 | 1259 | 133 | 145 | 83 | 1274 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:36:31Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:44:03Z._
