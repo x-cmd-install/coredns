@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.15.0` (2026-10-21)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 14,526 · **Forks**: 2,599 · **Open issues**: 2,579 · **Contributors**: 516
+- **Stars**: 14,527 · **Forks**: 2,602 · **Open issues**: 2,581 · **Contributors**: 517
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 4817 · **Open PRs**: 145 · **Closed issues**: 2404 · **Open issues**: 175 · **Commits**: 5321
+- **Releases**: 86 · **Merged PRs**: 4818 · **Open PRs**: 148 · **Closed issues**: 2404 · **Open issues**: 177 · **Commits**: 5322
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 57 | 63 | 2 | 16 | 62 |
-| last60d | 2026-10-18 | 1 | 133 | 89 | 13 | 21 | 143 |
-| 90d | 2026-09-18 | 1 | 194 | 104 | 22 | 22 | 205 |
-| last180d | 2026-06-20 | 4 | 479 | 121 | 45 | 26 | 489 |
-| 360d | 2025-12-22 | 9 | 779 | 129 | 83 | 35 | 782 |
-| last720d | 2024-12-27 | 16 | 1261 | 134 | 145 | 84 | 1276 |
+| 30d | 2026-11-18 | 0 | 51 | 62 | 2 | 15 | 63 |
+| last60d | 2026-10-19 | 1 | 130 | 92 | 13 | 23 | 144 |
+| 90d | 2026-09-19 | 1 | 194 | 107 | 22 | 24 | 206 |
+| last180d | 2026-06-21 | 4 | 480 | 123 | 45 | 28 | 490 |
+| 360d | 2025-12-23 | 9 | 779 | 132 | 83 | 36 | 783 |
+| last720d | 2024-12-28 | 16 | 1262 | 137 | 145 | 86 | 1277 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:54:02Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:16:28Z._
