@@ -14,11 +14,11 @@ x install coredns
 
 ## Code insight
 
-Total: **107,729** lines of code across **823** files in the top 5 languages.
+Total: **108,188** lines of code across **827** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 107,562 | 7,798 | 14,045 | 811 |
+| Go | 108,021 | 7,812 | 14,063 | 815 |
 | ForgeConfig | 62 | 19 | 3 | 1 |
 | Makefile | 42 | 12 | 12 | 2 |
 | Yaml | 40 | 0 | 0 | 8 |
@@ -26,7 +26,7 @@ Total: **107,729** lines of code across **823** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.4 / 10**
+Overall score: **8.5 / 10**
 
 Lowest-scoring checks:
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.15.0` (2026-10-21)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 14,525 · **Forks**: 2,602 · **Open issues**: 2,581 · **Contributors**: 517
+- **Stars**: 14,526 · **Forks**: 2,605 · **Open issues**: 2,582 · **Contributors**: 519
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 4818 · **Open PRs**: 148 · **Closed issues**: 2404 · **Open issues**: 177 · **Commits**: 5322
+- **Releases**: 86 · **Merged PRs**: 4827 · **Open PRs**: 145 · **Closed issues**: 2406 · **Open issues**: 176 · **Commits**: 5331
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 50 | 59 | 2 | 12 | 63 |
-| last60d | 2026-10-20 | 1 | 128 | 92 | 13 | 23 | 144 |
-| 90d | 2026-09-20 | 1 | 193 | 107 | 22 | 24 | 206 |
-| last180d | 2026-06-22 | 4 | 480 | 123 | 45 | 28 | 490 |
-| 360d | 2025-12-24 | 9 | 778 | 132 | 82 | 36 | 783 |
-| last720d | 2024-12-29 | 16 | 1262 | 137 | 145 | 86 | 1277 |
+| 30d | 2026-11-20 | 0 | 57 | 56 | 3 | 11 | 72 |
+| last60d | 2026-10-21 | 1 | 119 | 86 | 12 | 23 | 153 |
+| 90d | 2026-09-21 | 1 | 199 | 105 | 23 | 24 | 215 |
+| last180d | 2026-06-23 | 4 | 486 | 121 | 46 | 28 | 499 |
+| 360d | 2025-12-25 | 9 | 786 | 130 | 83 | 36 | 792 |
+| last720d | 2024-12-30 | 16 | 1270 | 135 | 146 | 86 | 1286 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:06:58Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:57:55Z._
