@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,526 · **Forks**: 2,605 · **Open issues**: 2,582 · **Contributors**: 519
+- **Stars**: 14,527 · **Forks**: 2,607 · **Open issues**: 2,582 · **Contributors**: 519
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 4827 · **Open PRs**: 145 · **Closed issues**: 2406 · **Open issues**: 176 · **Commits**: 5331
+- **Releases**: 86 · **Merged PRs**: 4827 · **Open PRs**: 152 · **Closed issues**: 2406 · **Open issues**: 176 · **Commits**: 5331
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 57 | 56 | 3 | 11 | 72 |
-| last60d | 2026-10-21 | 1 | 119 | 86 | 12 | 23 | 153 |
-| 90d | 2026-09-21 | 1 | 199 | 105 | 23 | 24 | 215 |
-| last180d | 2026-06-23 | 4 | 486 | 121 | 46 | 28 | 499 |
-| 360d | 2025-12-25 | 9 | 786 | 130 | 83 | 36 | 792 |
-| last720d | 2024-12-30 | 16 | 1270 | 135 | 146 | 86 | 1286 |
+| 30d | 2026-11-21 | 0 | 57 | 59 | 2 | 10 | 60 |
+| last60d | 2026-10-22 | 0 | 116 | 92 | 12 | 23 | 132 |
+| 90d | 2026-09-22 | 1 | 197 | 112 | 23 | 24 | 205 |
+| last180d | 2026-06-24 | 4 | 481 | 128 | 45 | 28 | 485 |
+| 360d | 2025-12-26 | 9 | 784 | 137 | 83 | 36 | 788 |
+| last720d | 2024-12-31 | 16 | 1270 | 142 | 146 | 84 | 1286 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:57:55Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:32:52Z._
