@@ -14,11 +14,11 @@ x install coredns
 
 ## Code insight
 
-Total: **108,791** lines of code across **826** files in the top 5 languages.
+Total: **109,104** lines of code across **826** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 108,624 | 7,588 | 14,108 | 814 |
+| Go | 108,937 | 7,635 | 14,135 | 814 |
 | ForgeConfig | 62 | 19 | 3 | 1 |
 | Makefile | 42 | 12 | 12 | 2 |
 | Yaml | 40 | 0 | 0 | 8 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,531 · **Forks**: 2,609 · **Open issues**: 2,583 · **Contributors**: 520
+- **Stars**: 14,533 · **Forks**: 2,612 · **Open issues**: 2,585 · **Contributors**: 522
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 4833 · **Open PRs**: 147 · **Closed issues**: 2406 · **Open issues**: 177 · **Commits**: 5337
+- **Releases**: 86 · **Merged PRs**: 4835 · **Open PRs**: 158 · **Closed issues**: 2408 · **Open issues**: 177 · **Commits**: 5339
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 61 | 54 | 2 | 10 | 66 |
-| last60d | 2026-10-24 | 0 | 119 | 87 | 12 | 24 | 138 |
-| 90d | 2026-09-24 | 1 | 199 | 107 | 23 | 24 | 211 |
-| last180d | 2026-06-26 | 4 | 485 | 123 | 44 | 29 | 491 |
-| 360d | 2025-12-28 | 9 | 789 | 132 | 82 | 36 | 794 |
-| last720d | 2025-01-02 | 16 | 1276 | 137 | 146 | 85 | 1292 |
+| 30d | 2026-11-24 | 0 | 61 | 65 | 3 | 11 | 68 |
+| last60d | 2026-10-25 | 0 | 117 | 99 | 13 | 25 | 140 |
+| 90d | 2026-09-25 | 1 | 201 | 118 | 24 | 25 | 213 |
+| last180d | 2026-06-27 | 4 | 485 | 134 | 46 | 29 | 493 |
+| 360d | 2025-12-29 | 9 | 789 | 142 | 84 | 36 | 796 |
+| last720d | 2025-01-03 | 16 | 1278 | 148 | 148 | 85 | 1294 |
 
 ## Release assets
 
@@ -95,6 +95,18 @@ Lowest-scoring checks:
 | [coredns_1.15.0_windows_amd64.zip](https://github.com/coredns/coredns/releases/download/v1.15.0/coredns_1.15.0_windows_amd64.zip) | 22.9 MiB | `native/win/x64` |
 | [coredns_1.15.0_windows_amd64.zip.sha256](https://github.com/coredns/coredns/releases/download/v1.15.0/coredns_1.15.0_windows_amd64.zip.sha256) | 99 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **62** distros on [repology.org](https://repology.org/project/coredns). **15** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.15.0` | ✅ latest |
+| Nix unstable | `1.15.0` | ✅ latest |
+| Void | `1.10.1` | ⚠️ outdated |
+| Alpine edge | `1.15.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.15.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `coredns` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +116,4 @@ Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:05:49Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:11:27Z._
