@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,533 · **Forks**: 2,612 · **Open issues**: 2,585 · **Contributors**: 522
+- **Stars**: 14,540 · **Forks**: 2,615 · **Open issues**: 2,585 · **Contributors**: 522
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 4835 · **Open PRs**: 158 · **Closed issues**: 2408 · **Open issues**: 177 · **Commits**: 5339
+- **Releases**: 86 · **Merged PRs**: 4835 · **Open PRs**: 165 · **Closed issues**: 2408 · **Open issues**: 177 · **Commits**: 5339
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 61 | 65 | 3 | 11 | 68 |
-| last60d | 2026-10-25 | 0 | 117 | 99 | 13 | 25 | 140 |
-| 90d | 2026-09-25 | 1 | 201 | 118 | 24 | 25 | 213 |
-| last180d | 2026-06-27 | 4 | 485 | 134 | 46 | 29 | 493 |
-| 360d | 2025-12-29 | 9 | 789 | 142 | 84 | 36 | 796 |
-| last720d | 2025-01-03 | 16 | 1278 | 148 | 148 | 85 | 1294 |
+| 30d | 2026-11-26 | 0 | 51 | 71 | 3 | 11 | 68 |
+| last60d | 2026-10-27 | 0 | 114 | 103 | 11 | 23 | 140 |
+| 90d | 2026-09-27 | 1 | 199 | 125 | 24 | 25 | 213 |
+| last180d | 2026-06-29 | 4 | 481 | 141 | 46 | 29 | 493 |
+| 360d | 2025-12-31 | 9 | 787 | 149 | 84 | 36 | 796 |
+| last720d | 2025-01-05 | 16 | 1278 | 155 | 148 | 85 | 1294 |
 
 ## Release assets
 
@@ -95,18 +95,6 @@ Lowest-scoring checks:
 | [coredns_1.15.0_windows_amd64.zip](https://github.com/coredns/coredns/releases/download/v1.15.0/coredns_1.15.0_windows_amd64.zip) | 22.9 MiB | `native/win/x64` |
 | [coredns_1.15.0_windows_amd64.zip.sha256](https://github.com/coredns/coredns/releases/download/v1.15.0/coredns_1.15.0_windows_amd64.zip.sha256) | 99 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **62** distros on [repology.org](https://repology.org/project/coredns). **15** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.15.0` | ✅ latest |
-| Nix unstable | `1.15.0` | ✅ latest |
-| Void | `1.10.1` | ⚠️ outdated |
-| Alpine edge | `1.15.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.15.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `coredns` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -116,4 +104,4 @@ Install metadata for coredns lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:11:27Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:53:55Z._
