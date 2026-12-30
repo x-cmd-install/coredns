@@ -47,22 +47,22 @@ x install coredns
 
 ## 流行度
 
-- **Star**: 14,542 · **Fork**: 2,623 · **开放 issue**: 2,587 · **贡献者**: 527
+- **Star**: 14,544 · **Fork**: 2,625 · **开放 issue**: 2,591 · **贡献者**: 527
 
 ## 累计统计
 
-- **发布数**: 86 · **已合并 PR**: 4850 · **开放 PR**: 165 · **已关闭 issue**: 2409 · **开放 issue**: 178 · **提交数**: 5354
+- **发布数**: 86 · **已合并 PR**: 4850 · **开放 PR**: 172 · **已关闭 issue**: 2409 · **开放 issue**: 182 · **提交数**: 5354
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 60 | 72 | 3 | 13 | 65 |
-| last60d | 2026-10-30 | 0 | 120 | 100 | 11 | 24 | 129 |
-| 90d | 2026-09-30 | 1 | 200 | 121 | 25 | 26 | 212 |
-| last180d | 2026-07-02 | 4 | 486 | 141 | 44 | 30 | 493 |
-| 360d | 2026-01-03 | 9 | 801 | 149 | 85 | 37 | 806 |
-| last720d | 2025-01-08 | 16 | 1293 | 155 | 149 | 86 | 1309 |
+| 30d | 2026-11-30 | 0 | 59 | 78 | 3 | 16 | 65 |
+| last60d | 2026-10-31 | 0 | 120 | 107 | 11 | 28 | 129 |
+| 90d | 2026-10-01 | 1 | 200 | 128 | 25 | 30 | 212 |
+| last180d | 2026-07-03 | 4 | 482 | 148 | 44 | 34 | 493 |
+| 360d | 2026-01-04 | 9 | 801 | 156 | 84 | 41 | 806 |
+| last720d | 2025-01-09 | 16 | 1293 | 162 | 149 | 90 | 1309 |
 
 ## Release 资产
 
@@ -95,18 +95,6 @@ x install coredns
 | [coredns_1.15.0_windows_amd64.zip](https://github.com/coredns/coredns/releases/download/v1.15.0/coredns_1.15.0_windows_amd64.zip) | 22.9 MiB | `native/win/x64` |
 | [coredns_1.15.0_windows_amd64.zip.sha256](https://github.com/coredns/coredns/releases/download/v1.15.0/coredns_1.15.0_windows_amd64.zip.sha256) | 99 B | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/coredns) 上共有 **62** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**31** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.15.0` | ✅ latest |
-| Nix unstable | `1.15.0` | ✅ latest |
-| Void | `1.10.1` | ⚠️ outdated |
-| Alpine edge | `1.15.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.15.0` | ✅ latest |
-
 ## 改进这些数据
 
 coredns 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `coredns` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -116,4 +104,4 @@ coredns 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:09:10Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:15:09Z._
