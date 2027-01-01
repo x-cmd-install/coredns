@@ -37,6 +37,20 @@
     - mark@markpash.me
   licenses:
     - Apache-2.0
+- repo: openeuler_25_03
+  srcname: coredns
+  binnames:
+    - coredns
+    - coredns-help
+  visiblename: coredns
+  version: 1.11.3
+  origversion: 1.11.3-1.4.oe2503
+  status: outdated
+  summary: CoreDNS is a DNS server/forwarder, written in Go
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
 - repo: alpine_3_19
   subrepo: community
   srcname: coredns
@@ -541,18 +555,6 @@
     - deltaduartedavid@gmail.com
   licenses:
     - Apache-2.0
-- repo: vaur
-  srcname: coredns-bin
-  binname: coredns-bin
-  visiblename: coredns-bin
-  version: 1.15.0
-  origversion: 1.15.0-1
-  status: newest
-  summary: A DNS server that chains plugins
-  maintainers:
-    - dominiquini@aur
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_25_05
   srcname: coredns
   visiblename: coredns
@@ -708,20 +710,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: openeuler_25_03
-  srcname: coredns
-  binnames:
-    - coredns
-    - coredns-help
-  visiblename: coredns
-  version: 1.11.3
-  origversion: 1.11.3-1.4.oe2503
-  status: outdated
-  summary: CoreDNS is a DNS server/forwarder, written in Go
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: coredns
@@ -845,6 +833,18 @@
     - hexchain@aur
   licenses:
     - Apache
+- repo: vaur
+  srcname: coredns-bin
+  binname: coredns-bin
+  visiblename: coredns-bin
+  version: 1.15.0
+  origversion: 1.15.0-1
+  status: newest
+  summary: A DNS server that chains plugins
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - Apache-2.0
 - repo: vaur
   srcname: coredns-git
   binname: coredns-git
